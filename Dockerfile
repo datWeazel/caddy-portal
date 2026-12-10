@@ -24,7 +24,7 @@ RUN npm prune --omit=dev
 # `docker-gen-alpine-linux-*`. Our runtime is Caddy's alpine image (musl), so we
 # pull the alpine variants. The arch names differ from buildx's TARGETPLATFORM:
 # arm v7 is named `armhf` in the docker-gen releases.
-FROM alpine:3.24 AS docker-gen
+FROM alpine:3.25 AS docker-gen
 ARG TARGETPLATFORM
 ARG DOCKER_GEN_VERSION=0.17.2
 
